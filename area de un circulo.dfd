@@ -1,0 +1,31 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+6
+1
+5
+radio
+1
+0
+4
+1
+51
+'Digite el valor del radio de la circunferencia : '
+5
+1
+5
+radio
+6
+1
+4
+area
+12
+radio^2*3.14
+4
+1
+51
+'El valor del area de la circunferencia es : ',area
+1

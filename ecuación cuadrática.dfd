@@ -1,0 +1,33 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+4
+1
+48
+'programa para resolver una ecuación cuadrática'
+4
+1
+37
+'Coeficientes de la ecuacion A,B y C'
+5
+1
+5
+A,B,C
+6
+2
+2
+X1
+26
+(-B+SQRT(B^2-4*A*C))/(2*A)
+2
+X2
+26
+(-B-SQRT(B^2-4*A*C))/(2*A)
+4
+1
+56
+'La solucion X1 es igual a  ',X1,' YX2  es igual a  ',X2
+1
